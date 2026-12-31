@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+build/
+dist/
+
+# atalho e pacote locais: guardam caminhos deste computador
+*.lnk
+*.zip
+
+# configurações e segredos
+.env*
+.vscode/
+.idea/
